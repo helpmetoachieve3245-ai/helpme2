@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "helpme2"
+version = "0.1.0"
+description = "An advanced multi-module Python application for testing."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "helpmetoachieve3245-ai" }]
+license = { text = "MIT" }
+
+[project.scripts]
+helpme2 = "helpme2.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
